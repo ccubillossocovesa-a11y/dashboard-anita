@@ -1,0 +1,15 @@
+{
+  "name": "dashboard-anita",
+  "version": "1.0.0",
+  "description": "Dashboard - Radiografía Comprador Empresas Socovesa",
+  "scripts": {
+    "dev": "http-server -p 3000",
+    "start": "http-server -p $PORT"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
